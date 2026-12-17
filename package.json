@@ -1,0 +1,1 @@
+{"license":"MIT","name":"log-secret-redactor","private":true,"scripts":{"start":"node main.ts","test":"node test.mjs"},"type":"module"}
